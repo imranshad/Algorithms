@@ -1,4 +1,6 @@
 
+import utils.transport
+import utils.session
 import random
 # Rabin_Miller primality check. Tests whether or not a number
 # is prime with a failure rate of: (1/2)^certainty
